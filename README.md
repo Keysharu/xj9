@@ -31,4 +31,18 @@ No requiere librerías externas. Solo necesitas tener [Python 3](https://www.pyt
 ### Despliegue del Agente (Equipos Aliados)
 Ejecuta el listener en los equipos que desees controlar dentro de tu red:
 ```bash
+
+---
+
+## 📚 Related Security Guides / Guías Relacionadas del Taller
+
+**[ES]** Artículos técnicos de ciberseguridad defensiva y laboratorio doméstico por **Raquel D. Torres (El taller de la gatita tech)**.  
+**[EN]** Defensive cybersecurity and homelab technical guides by **Raquel D. Torres (El taller de la gatita tech)**.
+
+- **[Guía Netrunner: Cómo Montar tu Propio Laboratorio de Ciberseguridad Doméstico](https://eltallerdelagatatech.blogspot.com/2026/09/guia-netrunner-como-montar-tu-propio.html)**
+- **[Kali Linux Quirúrgico en Docker: Despliegue Táctico con Red Host y Cero Bloatware](https://eltallerdelagatatech.blogspot.com/2026/09/kali-linux-quirurgico-en-docker.html)**
+- **[Inyecciones de Contexto Indirectas: Cuando el Wired se Vuelve Loco y tu IA se Niega a Cooperar](https://eltallerdelagatatech.blogspot.com/2026/10/inyecciones-de-contexto-indirectas.html)**
+- **[Portada del Taller / Workshop Blog — Bytes & Zarpas](https://eltallerdelagatatech.blogspot.com/)**
+
+*Autora: Raquel D. Torres (El taller de la gatita tech) · Author: Raquel D. Torres (El taller de la gatita tech)*
 python agente_fantasma.py
